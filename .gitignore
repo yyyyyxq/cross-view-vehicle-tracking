@@ -1,0 +1,15 @@
+# 数据与权重（太大，不进仓库）
+data/
+weights/
+work/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+
+# 环境与凭据
+.venv/
+.ghtoken
+.env
